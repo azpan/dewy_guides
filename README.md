@@ -130,7 +130,11 @@ When it's closed correctly, the latch and door look like this:
 
 ## Toilet at home
 
-- When she is awake and settled, she only goes on her **puppy pads**. If the pad is very dirty she may go at the edge of it instead, so please swap it for a fresh one.
+- When she is awake and settled, she only goes on her **puppy pads**. If the pad is very dirty she may go at the edge of it instead, so please keep it fresh. To keep things simple:
+  - **Only wee on it:** just lay a fresh pad on top of the old one. No need to take the old one out.
+  - **A dry poo:** if you can pick it up cleanly with kitchen roll, do that. No need to change the pad.
+  - **A big or messy poo:** please swap the pad for a fresh one.
+- **Please don't hold back on kitchen roll.** Use as much as you need to keep your hands clean; there are spares in the [supplies corner](#where-everything-is).
 - The pads on the balcony are held down with a pad holder.
 - **If she needs guiding to the toilet,** go out onto the balcony with her and close the door. After a little while she will usually go.
 - **If she goes on the balcony but not on the pad** (often when she is very excited or very tired), pick it up with kitchen roll and wipe the spot with the spray. If it's hard to clean, use more spray. The kitchen roll and the stain and odour spray are here:
