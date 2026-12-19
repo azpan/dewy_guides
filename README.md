@@ -1,10 +1,10 @@
-# Looking after Dewy 🐾
+# Looking after Dewy
 
 Thank you so much for looking after Dewy. It really means a lot.
 
 Please don't feel you need to keep her busy or stay with her all the time. If she eats, drinks, goes to the toilet, sleeps well and stays calm, that is plenty. There is no need to train her or reward her much. Just keep things simple, and use this guide whenever something comes up.
 
-> **📞 Emergency: +44 7725 359407**
+> **Emergency: +44 7725 359407**
 
 ---
 
@@ -264,4 +264,4 @@ There's no need to go out of your way to let her meet people or animals. **If in
 
 ---
 
-Thank you again for taking care of her. If anything at all is unclear, please don't hesitate to message me. 💛
+Thank you again for taking care of her. If anything at all is unclear, please don't hesitate to message me.
