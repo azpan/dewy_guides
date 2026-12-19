@@ -8,6 +8,8 @@
 
 Thank you so much for looking after Dewy. It really means a lot.
 
+She's still a puppy, so looking after her can be a little tricky at times, which makes me all the more grateful for your help and patience.
+
 Please don't feel you need to keep her busy or stay with her all the time. If she eats, drinks, goes to the toilet, sleeps well and stays calm, that is plenty. There is no need to train her or reward her much. Just keep things simple, and use this guide whenever something comes up.
 
 > **Emergency: +44 7725 359407**
