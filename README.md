@@ -10,7 +10,9 @@ Thank you so much for looking after Dewy. It really means a lot.
 
 She's still a puppy, so looking after her can be a little tricky at times, which makes me all the more grateful for your help and patience.
 
-Please don't feel you need to keep her busy or stay with her all the time. If she eats, drinks, goes to the toilet, sleeps well and stays calm, that is plenty. There is no need to train her or reward her much. Just keep things simple, and use this guide whenever something comes up.
+Please don't feel you need to keep her busy or stay with her all the time. If she eats, drinks, goes to the toilet, sleeps well and stays calm, that is plenty. There is no need to train her or reward her much. Just keep things simple.
+
+You don't need to read this guide all at once. [The essentials](#the-essentials) cover most of what you need, and the rest is here for when something comes up.
 
 > **Emergency: +44 7725 359407**
 
@@ -43,8 +45,8 @@ Please don't feel you need to keep her busy or stay with her all the time. If sh
 ## The essentials
 
 - **She sleeps a lot: about 18 to 20 hours a day.** As a rough guide, after **1 to 1.5 hours awake** she needs **2 to 3 hours of sleep**.
-- **Dedicated activity** (playing with other dogs, searching for treats, playing with people) is enough at **about 30 minutes at most**.
-- **Puppy witching hour:** between **5 pm and 9 pm** she may suddenly get very excited and start running around and biting, for 1 to 2 hours at a time. If she has had a long enough sleep beforehand, it may not happen at all. Depending on how she is, you can burn off some energy by playing with her (or going out), or make her rest. See [Over-excited or overtired](#over-excited-or-overtired-the-most-important-part).
+- **Dedicated activity** (playing with other dogs, searching for treats, playing with people) is enough at **about 30 minutes at most**. That said, she's a bit older now, so she can happily stay active for longer, as long as she can still calm down and behave well.
+- **Puppy witching hour:** between **5 pm and 9 pm** she may suddenly get very excited and start running around and biting, for 1 to 2 hours at a time. If she has had a long enough sleep beforehand, it may not happen at all. Depending on how she is, you can burn off some energy by playing with her (or going out), or help her rest. See [Over-excited or overtired](#over-excited-or-overtired-the-most-important-part).
 - **Puppies are easily distracted** and can forget their own needs: eating, going to the toilet and sleeping. She often needs you to guide her to them (see [Toilet: when and how](#toilet-when-and-how) and [Helping her settle and sleep](#helping-her-settle-and-sleep)).
 - **When nobody is in the room, she goes in her crate, fully closed.** See [The crate](#the-crate).
 - **After a walk or any high-energy play, she needs to rest straight away.** See [Helping her settle and sleep](#helping-her-settle-and-sleep).
@@ -104,9 +106,9 @@ While she is roaming, you can leave the balcony door open just wide enough for h
 
 ### Closing it properly
 
-**Please always make sure the crate is fully closed.** If it isn't, she may get out, and unsupervised that can lead to trouble.
+**Please always make sure the crate is fully closed.** If it isn't, she may get out, and on her own she could get into trouble.
 
-Check the four circled points every time:
+Please check the four circled points every time:
 
 <img src="images/crate-check-points.jpg" width="500" alt="Crate door with four circled points: the clip at the top, the top-right corner, the clips along the bottom and the bottom-right corner">
 
@@ -244,7 +246,7 @@ The differences are subtle and hard to describe, so please judge by how she is a
 
 **Before you go:**
 
-- **The tracker must be on her collar, switched on and charged.**
+- **Please make sure the tracker is on her collar, switched on and charged.**
 - The lead clips onto her **harness**; the tracker goes on her **collar**.
 - **Tracker button:**
   - **Long press:** turn it on or off.
