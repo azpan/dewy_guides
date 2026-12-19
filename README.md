@@ -40,7 +40,7 @@ Please don't feel you need to keep her busy or stay with her all the time. If sh
 
 ## The essentials
 
-- **She sleeps a lot.** As a rough guide, after **1 to 1.5 hours awake** she needs **2 to 3 hours of sleep**.
+- **She sleeps a lot: about 18 to 20 hours a day.** As a rough guide, after **1 to 1.5 hours awake** she needs **2 to 3 hours of sleep**.
 - **Dedicated activity** (playing with other dogs, searching for treats, playing with people) is enough at **about 30 minutes at most**.
 - **Puppy witching hour:** between **5 pm and 9 pm** she may suddenly get very excited and start running around and biting, for 1 to 2 hours at a time. If she has had a long enough sleep beforehand, it may not happen at all. Depending on how she is, you can burn off some energy by playing with her (or going out), or make her rest. See [Over-excited or overtired](#over-excited-or-overtired-the-most-important-part).
 - **Puppies are easily distracted** and can forget their own needs: eating, going to the toilet and sleeping. She often needs you to guide her to them (see [Toilet: when and how](#toilet-when-and-how) and [Helping her settle and sleep](#helping-her-settle-and-sleep)).
