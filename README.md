@@ -131,7 +131,11 @@ When it's closed correctly, the latch and door look like this:
 - When she is awake and settled, she only goes on her **puppy pads**. If the pad is very dirty she may go at the edge of it instead, so please swap it for a fresh one.
 - The pads on the balcony are held down with a pad holder.
 - **If she needs guiding to the toilet,** go out onto the balcony with her and close the door. After a little while she will usually go.
-- **If she goes on the balcony but not on the pad** (often when she is very excited or very tired), pick it up with kitchen roll and wipe the spot with the spray. If it's hard to clean, use more spray. Please put the rubbish bag in this corner:
+- **If she goes on the balcony but not on the pad** (often when she is very excited or very tired), pick it up with kitchen roll and wipe the spot with the spray. If it's hard to clean, use more spray. The kitchen roll and the stain and odour spray are here:
+
+<img src="images/cleaning-spray-and-kitchen-roll.jpg" width="400" alt="Kitchen roll and the Nature's Miracle stain and odour remover spray">
+
+Please put the rubbish bag in this corner:
 
 <img src="images/balcony-rubbish-corner.jpg" width="500" alt="Corner of the balcony where the rubbish bag goes">
 
