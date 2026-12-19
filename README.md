@@ -288,7 +288,7 @@ There's no need to go out of your way to let her meet people or animals. **If in
 | **No** | To stop something | **Say it once only.** If she turns her attention away, give her some food, and play with her if it suits. If she doesn't respond, move her or the object away. |
 | **Under** | Come back to your feet / under your legs | |
 | **Back** | Bring her attention back and have her come back to you | Reward her when she comes back. |
-| **Off** | She's climbing onto an edge and needs to get down | No reward needed. |
+| **Off** (new, she's still learning it) | To get her down off an edge she's climbing, such as the [boundaries](#her-space-and-boundaries) | No reward needed. |
 
 A treat here always means just a small piece (see [Food, water and treats](#food-water-and-treats)).
 
