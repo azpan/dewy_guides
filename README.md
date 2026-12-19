@@ -37,7 +37,10 @@ Please don't feel you need to keep her busy or stay with her all the time. If sh
 - **She sleeps a lot.** As a rough guide, after **1 to 1.5 hours awake** she needs **2 to 3 hours of sleep**.
 - **Dedicated activity** (playing with other dogs, searching for treats, playing with people) is enough at **about 30 minutes at most**.
 - **Puppy witching hour:** between **5 pm and 9 pm** she may suddenly get very excited and start running around and biting, for 1 to 2 hours at a time. If she has had a long enough sleep beforehand, it may not happen at all. Depending on how she is, you can burn off some energy by playing with her (or going out), or make her rest. See [Over-excited or overtired](#over-excited-or-overtired-the-most-important-part).
-- **Puppies are easily distracted** and can forget their own needs: eating, going to the toilet and sleeping. She often needs you to guide her to them.
+- **Puppies are easily distracted** and can forget their own needs: eating, going to the toilet and sleeping. She often needs you to guide her to them (see [Toilet: when and how](#toilet-when-and-how) and [Helping her settle and sleep](#helping-her-settle-and-sleep)).
+- **When nobody is in the room, she goes in her crate, fully closed.** See [The crate](#the-crate).
+- **After a walk or any high-energy play, she needs to rest straight away.** See [Helping her settle and sleep](#helping-her-settle-and-sleep).
+- **Outside, please keep her on the lead** unless you're somewhere very safe. See [Going out](#going-out).
 
 ---
 
@@ -134,15 +137,15 @@ More on timing in [Toilet: when and how](#toilet-when-and-how).
 
 **After 30 to 40 minutes of high-energy activity, she needs guiding to rest.** After low-energy time (roaming freely, being at home), this may be after 1 to 2 hours instead. In order:
 
-1. Offer **food and water**.
-2. Take her to the **balcony for the toilet**. She is young and easily distracted, so this may take a little patience and more than one try.
-3. Put her in the **crate**.
+1. Offer **food and water** (see [Food, water and treats](#food-water-and-treats)).
+2. Take her to the **balcony for the toilet** (see [Toilet at home](#toilet-at-home)). She is young and easily distracted, so this may take a little patience and more than one try.
+3. Put her in the **crate**, and make sure it's [closed properly](#closing-it-properly).
 
 **To help her calm down,** you can drape the curtain over the crate like this to cut out distractions. **Make sure there is a gap at the bottom for air.** If she is very worked up, she may need your help to settle (see [Over-excited or overtired](#over-excited-or-overtired-the-most-important-part)).
 
 <img src="images/crate-covered-with-curtain.jpg" width="500" alt="Curtain draped over the crate with a gap at the bottom">
 
-**If she complains in the crate:**
+### If she complains in the crate
 
 - When she is very tired, she may grumble even in the crate. If she has eaten, drunk and been to the toilet, and she quietens down after a while, it's fine to let her sleep.
 - When she is extremely wound up (very tired and over-stimulated), she may protest for a long time: shaking her toys hard, scratching at the crate and so on. This is usually safe.
@@ -155,6 +158,7 @@ More on timing in [Toilet: when and how](#toilet-when-and-how).
 - **Water:** always leave some out. As long as there is water, that's fine.
 - **Puppy food:** half a bowl each time. If she doesn't eat it, just leave it there. Meals are roughly every 3 to 4 hours.
 - **At my flat:** one cup of food per meal. **For your visit she should only need two meals.**
+- **After eating she will very likely need a poo,** often within 10 minutes (see [Toilet: when and how](#toilet-when-and-how)).
 - **Her tummy has been sensitive lately,** so please soften the food with water (in the cup) before giving it to her.
 - **Treats: please don't give too many.** Break off just a small piece at a time, or give a single freeze-dried piece.
 
@@ -164,10 +168,10 @@ More on timing in [Toilet: when and how](#toilet-when-and-how).
 
 - **After waking up,** she will very likely need a wee and a poo. There can be 10 minutes or more between the two.
 - **After eating,** she will very likely need a poo, often within 10 minutes.
-- **Signs she needs to go:** sniffing, circling, or seeming to look for a *spot* rather than an object. Guide her to the pad.
+- **Signs she needs to go:** sniffing, circling, or seeming to look for a *spot* rather than an object. Guide her to the pad (at my flat, see [Toilet at home](#toilet-at-home)).
 - **Pads must be held down with the pad holder**, or she will treat them as toys. On the balcony you may need to keep an eye on her.
 - If you're unsure about the sofa or wherever she is resting, you can put a pad down in advance, though she may tear it up as a toy.
-- **If she has an accident, please don't tell her off.** Just clean it up.
+- **If she has an accident, please don't tell her off.** Just clean it up (see [Toilet at home](#toilet-at-home)).
 
 ---
 
@@ -185,7 +189,7 @@ If she has been awake too long, is too tired, or has had too much stimulation, s
 **What to do:**
 
 1. **Before picking her up, try *Sit* or *Down* first.** She needs time to cool off. When she is very excited, *Down* may need guiding: hold your hand, or a treat, near her nose.
-2. **Put her somewhere safe to rest.** If she has already been to the toilet, put her in the crate, or anywhere safe with nothing for her to get into.
+2. **Put her somewhere safe to rest.** If she has already been to the toilet, put her in the crate ([closed properly](#closing-it-properly)), or anywhere safe with nothing for her to get into. Covering the crate with the curtain helps her calm down (see [Helping her settle and sleep](#helping-her-settle-and-sleep)).
 3. **If the crate isn't an option,** try holding her and she may slowly calm down. **If she keeps struggling, don't force it.** You can also put her on a comfy sofa or cushion and let her calm down and fall asleep there. Please keep an eye on her so she doesn't fall off.
 4. **If it's because she is overtired, she must rest:** stop interacting, cut down the stimulation and let her quieten down.
 
@@ -216,7 +220,7 @@ If she starts whining or barking, she may:
 - **Need the toilet:** guide her to the pad.
 - **Be too tired or over-stimulated:** if she is also biting and jumping about, **rest comes first** (see [above](#over-excited-or-overtired-the-most-important-part)).
 
-The differences are subtle and hard to describe, so please judge by how she is at the time.
+The differences are subtle and hard to describe, so please judge by how she is at the time. If she is whining in her crate, see [If she complains in the crate](#if-she-complains-in-the-crate).
 
 ---
 
@@ -233,14 +237,16 @@ The differences are subtle and hard to describe, so please judge by how she is a
 
 **Off the lead:** with me she usually doesn't leave my side, but I'm not sure how she'll be with someone else. So **unless you're somewhere very safe** (such as the quiet, enclosed lawn down the stairs at Olympic Park), **please keep her on the lead.**
 
-**How long:** most puppies get over-stimulated, excited and tired after about 20 minutes out, and start showing it: not listening, getting too excited. With good management and a sensible routine, though, she can walk for a long time, even half a day. **When you get home, she needs to rest straight away.**
+**How long:** most puppies get over-stimulated, excited and tired after about 20 minutes out, and start showing it: not listening, getting too excited (see [Over-excited or overtired](#over-excited-or-overtired-the-most-important-part)). **But with good management and a sensible routine (see [The essentials](#the-essentials)), she can walk for a long time, even half a day.**
+
+**When you get home, she needs to rest straight away:** food and water, the toilet, then the crate. See [Helping her settle and sleep](#helping-her-settle-and-sleep).
 
 **Meeting people and dogs.** She is very young and gets excited easily, especially as soon as she goes out or first sees a person or dog.
 
 - **If she gets excited:** keep your distance from people and animals, or lead her away straight away.
 - **If she gets very excited:**
   - If she has slept well and isn't tired, stand still and let her calm down. She can look, but no playing.
-  - If she is tired or over-excited, stand still first, then decide whether to carry on or go home.
+  - If she is tired or over-excited, stand still first, then decide whether to carry on or go home (see [Over-excited or overtired](#over-excited-or-overtired-the-most-important-part)).
 - **Give the lead a gentle tug.** If she looks back at you with her attention on you, reward her.
 - **If she stays calm:** when you get close to a person or animal and she doesn't immediately lunge or jump up at their legs, she may go closer. **If she starts getting excited, lead her away at once.**
 - **If she stays calm throughout** (walking alongside you, interacting nicely), give her a reward now and then.
@@ -261,6 +267,8 @@ There's no need to go out of your way to let her meet people or animals. **If in
 | **Under** | Come back to your feet / under your legs | |
 | **Back** | Bring her attention back and have her come back to you | Reward her when she comes back. |
 | **Off** | She's climbing onto an edge and needs to get down | No reward needed. |
+
+A treat here always means just a small piece (see [Food, water and treats](#food-water-and-treats)).
 
 ---
 
