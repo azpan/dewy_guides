@@ -236,6 +236,10 @@ The differences are subtle and hard to describe, so please judge by how she is a
 
 - **The tracker must be on her collar, switched on and charged.**
 - The lead clips onto her **harness**; the tracker goes on her **collar**.
+- **Tracker button:**
+  - **Long press:** turn it on or off.
+  - **Double press:** turn its lights on, for when it's dim or dark outside.
+  - **Single press:** turn the lights off.
 - I'll send you her tracking link directly. If you need live GPS switched on, just message me.
 - Take the walk bag if you need it (see [Where everything is](#where-everything-is)).
 
