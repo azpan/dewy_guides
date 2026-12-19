@@ -69,10 +69,13 @@ Her new replacement bed hasn't arrived yet, so for now she may be using a tempor
 
 When she is free to roam, her area is the bedroom and the balcony:
 
-- **Bedroom:** the bed and the baby gate mark the edge.
-- **Balcony:** the cardboard boxes and the wooden fence mark the edge.
+**Bedroom:** the bed and the baby gate mark the edge.
 
 <img src="images/room-overview.jpg" width="500" alt="Dewy in her area, with the crate, water bowls, baby gate and bed">
+
+**Balcony:** the cardboard boxes and the wooden fence mark the edge.
+
+<img src="images/balcony-boundary-and-pad.jpg" width="500" alt="Balcony boundary: the cardboard boxes and the wooden fence, with her puppy pad in front">
 
 **Unless you have let her out to play, she must not go past these boundaries, or jump on or climb their edges.**
 
@@ -118,9 +121,6 @@ When it's closed correctly, the latch and door look like this:
 
 - When she is awake and settled, she only goes on her **puppy pads**. If the pad is very dirty she may go at the edge of it instead, so please swap it for a fresh one.
 - The pads on the balcony are held down with a pad holder.
-
-<img src="images/balcony-boundary-and-pad.jpg" width="500" alt="Balcony with the boxes and wooden fence as the boundary, and a puppy pad in its holder">
-
 - **If she needs guiding to the toilet,** go out onto the balcony with her and close the door. After a little while she will usually go.
 - **If she goes on the balcony but not on the pad** (often when she is very excited or very tired), pick it up with kitchen roll and wipe the spot with the spray. If it's hard to clean, use more spray. Please put the rubbish bag in this corner:
 
