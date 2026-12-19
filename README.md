@@ -1,5 +1,11 @@
 # Looking after Dewy
 
+<p align="center">
+<img src="images/dewy.jpg" width="320" alt="Dewy sitting nicely and looking up, with one blue eye and one brown eye">
+<br>
+<em>Hello, I'm Dewy. Thank you for looking after me!</em>
+</p>
+
 Thank you so much for looking after Dewy. It really means a lot.
 
 Please don't feel you need to keep her busy or stay with her all the time. If she eats, drinks, goes to the toilet, sleeps well and stays calm, that is plenty. There is no need to train her or reward her much. Just keep things simple, and use this guide whenever something comes up.
